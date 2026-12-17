@@ -1,0 +1,10 @@
+node_modules/
+dist/
+target/
+.local/
+.env*
+.vercel/
+*.log
+.DS_Store
+test-results/
+playwright-report/
